@@ -166,3 +166,8 @@ nav a.dil:hover { background: var(--kirmizi); color: #fff; }
 
 /* Telefonda alt bilgi tek sütun */
 @media (max-width: 560px) { .alt-izgara { grid-template-columns: 1fr !important; } }
+
+.marka-gruplari { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.marka-grup { background: #fff; border: 1px solid var(--cizgi); border-radius: 14px; padding: 18px 20px; }
+.marka-grup h3 { margin: 0 0 10px; color: var(--kirmizi); font-size: 18px; }
+.marka-grup p { margin: 0 0 8px; font-size: 15px; line-height: 1.5; }
