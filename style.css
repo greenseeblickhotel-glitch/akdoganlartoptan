@@ -171,3 +171,5 @@ nav a.dil:hover { background: var(--kirmizi); color: #fff; }
 .marka-grup { background: #fff; border: 1px solid var(--cizgi); border-radius: 14px; padding: 18px 20px; }
 .marka-grup h3 { margin: 0 0 10px; color: var(--kirmizi); font-size: 18px; }
 .marka-grup p { margin: 0 0 8px; font-size: 15px; line-height: 1.5; }
+
+.kahraman h1 .h1-alt { display: block; font-size: .42em; font-weight: 600; line-height: 1.3; margin-top: 8px; opacity: .92; }
