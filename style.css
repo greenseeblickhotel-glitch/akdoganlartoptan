@@ -160,9 +160,6 @@ nav a.dil { border: 1.5px solid var(--kirmizi); color: var(--kirmizi); padding: 
 nav a.dil:hover { background: var(--kirmizi); color: #fff; }
 
 /* Arapça (sağdan sola) */
-[dir="rtl"] body { font-family: Tahoma, "Geeza Pro", "Segoe UI", Arial, sans-serif; }
-[dir="rtl"] .not-kutusu { border-left: 0; border-right: 4px solid var(--eksik-kenar); }
-[dir="rtl"] .saatler td:last-child { text-align: left; }
 
 /* Telefonda alt bilgi tek sütun */
 @media (max-width: 560px) { .alt-izgara { grid-template-columns: 1fr !important; } }
