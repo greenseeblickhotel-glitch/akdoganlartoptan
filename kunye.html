@@ -80,5 +80,17 @@
 </footer>
 <a class="ara-sabit" href="tel:+905373731453">📞 Hemen ara</a>
 <a class="wa-sabit" href="https://wa.me/905373731453?text=Merhaba%2C%20toptan%20fiyat%20ve%20sipari%C5%9F%20bilgisi%20almak%20istiyorum." rel="noopener">WhatsApp sipariş</a>
+<script data-goatcounter="https://akdoganlar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var h = a.getAttribute("href"), ad = null;
+  if (h.indexOf("tel:") === 0) ad = "tikla-telefon";
+  else if (h.indexOf("wa.me") > -1) ad = "tikla-whatsapp";
+  else if (h.indexOf("google.com/maps") > -1 || h.indexOf("maps.app") > -1) ad = "tikla-yol-tarifi";
+  if (ad) window.goatcounter.count({ path: ad, title: location.pathname, event: true });
+});
+</script>
 </body>
 </html>

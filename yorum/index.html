@@ -15,4 +15,15 @@
 <p>Görüş ve önerilerinizi şimdi WhatsApp'tan iletebilirsiniz:</p>
 <p><a class="dugme" href="https://wa.me/905373731453?text=Merhaba%2C%20hizmetiniz%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9F%C3%BCm%3A">WhatsApp'tan yazın</a></p>
 <p><a href="/">← Ana sayfa</a></p>
-</main></body></html>
+</main><script data-goatcounter="https://akdoganlar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var h = a.getAttribute("href"), ad = null;
+  if (h.indexOf("tel:") === 0) ad = "tikla-telefon";
+  else if (h.indexOf("wa.me") > -1) ad = "tikla-whatsapp";
+  else if (h.indexOf("google.com/maps") > -1 || h.indexOf("maps.app") > -1) ad = "tikla-yol-tarifi";
+  if (ad) window.goatcounter.count({ path: ad, title: location.pathname, event: true });
+});
+</script></body></html>

@@ -47,8 +47,8 @@
   <h2>Data controller</h2>
   <p>Akdoğanlar Toptan Gıda – Hidayet Akdoğan (sole proprietorship), Demirkapı Mahallesi, Bağcılar Asfaltı Caddesi No: 21/A, 34214 Bağcılar / Istanbul, Türkiye.</p>
   <h2>What data does this website process?</h2>
-  <p>This website has no contact form, no user accounts, no cookies and no visitor tracking.
-  The hosting server may keep technical access logs (IP address, date/time) for security. This website is hosted by GitHub, Inc. (GitHub Pages)</p>
+  <p>This website has no contact form, no user accounts, no cookies and no personal visitor tracking.
+  The hosting server may keep technical access logs (IP address, date/time) for security. This website is hosted by GitHub, Inc. (GitHub Pages). For visit counts we use GoatCounter, a cookie-free statistics service that does not identify visitors or store IP addresses.</p>
   <h2>Phone, WhatsApp and email</h2>
   <p>Information you share when contacting us by phone, WhatsApp or email is used only to answer your request and fulfil your order.</p>
   <h2>External links</h2>
@@ -86,5 +86,17 @@
 </footer>
 <a class="ara-sabit" href="tel:+905373731453">📞 Call now</a>
 <a class="wa-sabit" href="https://wa.me/905373731453?text=Hello%2C%20I%20would%20like%20wholesale%20prices%20and%20order%20information." rel="noopener">WhatsApp order</a>
+<script data-goatcounter="https://akdoganlar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var h = a.getAttribute("href"), ad = null;
+  if (h.indexOf("tel:") === 0) ad = "tikla-telefon";
+  else if (h.indexOf("wa.me") > -1) ad = "tikla-whatsapp";
+  else if (h.indexOf("google.com/maps") > -1 || h.indexOf("maps.app") > -1) ad = "tikla-yol-tarifi";
+  if (ad) window.goatcounter.count({ path: ad, title: location.pathname, event: true });
+});
+</script>
 </body>
 </html>
